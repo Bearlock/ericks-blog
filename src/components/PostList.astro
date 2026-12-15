@@ -20,15 +20,17 @@ const years = [...byYear.keys()].sort((a, b) => b - a);
     <ul class="post-list">
       {byYear.get(year).map((post) => (
         <li class="post-row">
-          <h3 class="post-title"><a href={`/posts/${post.id}`}>{post.data.title}</a></h3>
-          <p class="post-meta">
+          <div class="post-rail">
             <Date datetime={post.data.date} format="short" />
-            <span aria-hidden="true"> · </span>{readingTime(post.body)} min read
+            <span class="post-rt">{readingTime(post.body)} min</span>
+          </div>
+          <div class="post-main">
+            <h3 class="post-title"><a href={`/posts/${post.id}`}>{post.data.title}</a></h3>
+            {post.data.description && <p class="post-desc">{post.data.description}</p>}
             {post.data.tags?.length > 0 && (
-              <><span aria-hidden="true"> · </span>{post.data.tags.join(", ")}</>
+              <p class="post-tags">{post.data.tags.join(" · ")}</p>
             )}
-          </p>
-          {post.data.description && <p class="post-desc">{post.data.description}</p>}
+          </div>
         </li>
       ))}
     </ul>

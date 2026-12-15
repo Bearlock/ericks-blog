@@ -8,16 +8,18 @@ const isActive = (href) => path === href || (href !== "/" && path.startsWith(hre
 ---
 <div class="navi">
   <a class="brand" href="/">Robots Have Feelings</a>
-  <div class="nav-actions">
-    <ThemeIcon />
-    <Hamburger />
+  <Hamburger />
+  <div class="nav-menu" id="nav-links">
+    <ul class="nav-primary">
+      <li><a href="/about/" aria-current={isActive("/about/") ? "page" : undefined}>About</a></li>
+      <li><a href="/tags/" aria-current={isActive("/tags/") ? "page" : undefined}>Tags</a></li>
+    </ul>
+    <div class="nav-utility">
+      <a href="https://github.com/bearlock" aria-label="GitHub"><Icon name="mdi:github" aria-hidden="true" /></a>
+      <a href="https://linkedin.com/in/bearlock" aria-label="LinkedIn"><Icon name="mdi:linkedin" aria-hidden="true" /></a>
+      <a href="/rss.xml" aria-label="RSS feed"><Icon name="mdi:rss" aria-hidden="true" /></a>
+      <ThemeIcon />
+    </div>
   </div>
-  <ul class="nav-links" id="nav-links">
-    <li><a href="/about/" aria-current={isActive("/about/") ? "page" : undefined}>About</a></li>
-    <li><a href="/tags/" aria-current={isActive("/tags/") ? "page" : undefined}>Tags</a></li>
-    <li><a href="https://github.com/bearlock" aria-label="GitHub"><Icon name="mdi:github" aria-hidden="true" /></a></li>
-    <li><a href="https://linkedin.com/in/bearlock" aria-label="LinkedIn"><Icon name="mdi:linkedin" aria-hidden="true" /></a></li>
-    <li><a href="/rss.xml" aria-label="RSS feed"><Icon name="mdi:rss" aria-hidden="true" /></a></li>
-  </ul>
 </div>
 <hr />
