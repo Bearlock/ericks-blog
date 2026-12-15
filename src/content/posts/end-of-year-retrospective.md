@@ -75,7 +75,7 @@ First and foremost, I got to learn ML, specifically `SML`. This was my first rea
 
 ML is poetry in motion. Between the pattern-matching function parameters, the functionally pure recursion, the possibility for endless streams (theoretically) ML is one of the most different and interesting languages I've ever had the pleasure of working with. Let's look at this following snippet:
 
-```ml
+```ocaml
 fun quicksort (nil, _) = nil
 |   quicksort (head::rest, f) =
   let
