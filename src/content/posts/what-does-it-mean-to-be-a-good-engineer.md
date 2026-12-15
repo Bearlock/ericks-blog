@@ -39,7 +39,7 @@ Software development is a process that involves several steps and processes. It 
 
 **Generate problem solving idea in mushy brain space -> Implement idea in the ephemeral realm of 1's and 0's**
 
-The basic gist is that software developers are tasked with the sacred duty of solving problems; they are the interface between human intent and computers. As such, it's important to ask the question of how to achive this problem solving, or what does this problem solving look like? A quick and dirty breakdown of my preferred process would look like the following:
+The basic gist is that software developers are tasked with the sacred duty of solving problems; they are the interface between human intent and computers. As such, it's important to ask the question of how to archive this problem solving, or what does this problem solving look like? A quick and dirty breakdown of my preferred process would look like the following:
 
 - Identify the problem
 - Validate and verify the problem definition
@@ -59,9 +59,9 @@ Maybe I over-emphasized verification and validation, but I don't see enough of i
 ![mytemple][whiteboard]
 *If only I could be so grossly evanescent*
 
-Another point emphasized in the process above (perhaps a little more subtly) is the act of prototyping. A low-fidelity protoype is nothing more than a mockup, a tiny and relatively insignificant first pass at idea crystallization. It doesn't focus on implementation, it doesn't focus on design — no details, only big picture. For me, this happens best at the whiteboard. A whiteboard is the perfect medium and model of impermanence. Nothing is sacred. Ideas can be removed as easily as added. Whiteboards are the altar of the ephemeral, and as such, lend themselves to concept generation, concept synthesis, and concept failure.
+Another point emphasized in the process above (perhaps a little more subtly) is the act of prototyping. A low-fidelity prototype is nothing more than a mockup, a tiny and relatively insignificant first pass at idea crystallization. It doesn't focus on implementation, it doesn't focus on design — no details, only big picture. For me, this happens best at the whiteboard. A whiteboard is the perfect medium and model of impermanence. Nothing is sacred. Ideas can be removed as easily as added. Whiteboards are the altar of the ephemeral, and as such, lend themselves to concept generation, concept synthesis, and concept failure.
 
-Once the low-fidelity protoype has been verified and validated I think it's safe to create a walking skeleton. [This blog post][codeclimate] gives a better explanation than I could. But the gist of it, according to [Alistair Cockburn][cockburn] (best name) is as follows:
+Once the low-fidelity prototype has been verified and validated I think it's safe to create a walking skeleton. [This blog post][codeclimate] gives a better explanation than I could. But the gist of it, according to [Alistair Cockburn][cockburn] (best name) is as follows:
 
 > A Walking Skeleton is a tiny implementation of the system that performs a small end-to-end function. It need not use the final architecture, but it should link together the main architectural components. The architecture and the functionality can then evolve in parallel.
 
@@ -79,16 +79,16 @@ The section above is a bit of a tangent. It's mostly a breakdown of how I solve 
 - Build foundational solutions to that problem
 - Use the best tool for solving the problem
 - Validate and verify constantly
-- Foster curiousity and creativity
+- Foster curiosity and creativity
 - Fail fast; fail often
 - Design with human boundaries in mind
-- Learn to find information and read doumentation
+- Learn to find information and read documentation
 - Ask questions and ask them effectively
 - And so many other points that it gets hard to narrow the list
 
 ## In the Context of Being a Colleague
 
-This post has gotten too long already, but this section is important enough to make the post longer. No engineer is an island. Successful software projects are more often the product of an effective team than not. I could dedicate an entire post to this topic. But right now I won't. Big pictue ideas are as follows:
+This post has gotten too long already, but this section is important enough to make the post longer. No engineer is an island. Successful software projects are more often the product of an effective team than not. I could dedicate an entire post to this topic. But right now I won't. Big picture ideas are as follows:
 
 - Be a mentor; share, teach, and welcome those with less experience
 - Be a student; learn, absorb, and lend an ear to those with more experience

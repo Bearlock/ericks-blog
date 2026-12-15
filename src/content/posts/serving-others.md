@@ -24,7 +24,7 @@ Robots is a kid's movie, but like most kid's movies, there's wisdom there. Helpi
 
 Software in service to others is software filled with purpose. It has this sort of internal inertia that helps carry it towards the finish line. It doesn't languish in obscurity or atrophy from lack of direction. When the needs of others serve as a project's compass, it's difficult to get lost in the wilderness. 
 
-Personally and anectodally speaking, writing software that doesn't have a purpose is hard -- and soul-grinding. It wears you down because you don't have a 'why'. People can give you wishy-washy counterfeit 'whys'; pleasing investors, making money, keeping the perpetual motion machine of gainful employment going. All of these can spur software development for a little bit, but they lack depth. These reasons sputter out quickly and the specter of developing vapid and pointless software looms in the collective unconsious of the team. 
+Personally and anecdotally speaking, writing software that doesn't have a purpose is hard -- and soul-grinding. It wears you down because you don't have a 'why'. People can give you wishy-washy counterfeit 'whys'; pleasing investors, making money, keeping the perpetual motion machine of gainful employment going. All of these can spur software development for a little bit, but they lack depth. These reasons sputter out quickly and the specter of developing vapid and pointless software looms in the collective unconscious of the team. 
 
 Software without purpose -- without serving others -- is a superficial facade.
 

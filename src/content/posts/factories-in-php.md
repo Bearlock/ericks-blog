@@ -12,7 +12,7 @@ There are two modern perspectives on factories.
 
 On one hand, there's a view that the factory is a paragon of efficiency, process management, and virtue. It's a black box and transmutation circle — you throw raw materials in one end and get a polished, finished product out the other. A factory is the height of human ingenuity, using scientific and calculated methods to reduce waste, increase output, and widen profit margins by continuously shaving away the extraneous and skating the razor thin bleeding edge. It employs hundreds of people focusing all their labor, energy, and human capital on keeping the squeaky wheels of the global economy liberally greased.
 
-On the other, there's a perspective that the factory is a noxious peddler of useless widgets — the ultimate reflection of humanity's voracious appetites and the perfect manifestation of a capitalist market; grungy, boot-stamping, and soul-sucking. A factory is a pit of a darkness and pollution. Somewhere that the human spirit goes to die — so that the new iPhone can live. It exists only to enrich and entertain bourgeous overlords, rob the proletariat of her labor, and keep a boot firmly pressed upon humanity's cheek.
+On the other, there's a perspective that the factory is a noxious peddler of useless widgets — the ultimate reflection of humanity's voracious appetites and the perfect manifestation of a capitalist market; grungy, boot-stamping, and soul-sucking. A factory is a pit of a darkness and pollution. Somewhere that the human spirit goes to die — so that the new iPhone can live. It exists only to enrich and entertain bourgeois overlords, rob the proletariat of her labor, and keep a boot firmly pressed upon humanity's cheek.
 
 Whoa. It got all ideological up in here. But these strawmen deserve names; how about `Milton` and `Upton`?
 
@@ -70,7 +70,7 @@ class AnchovyPizza implements Pizza {
 }
 ```
 
-This is a contrived, albeit simple, example. The classes do their contractual thing by implementing `Pizza`, and adhere to it by definining a `bake()` function. Peaches and gravy. Even though they define the function required in the interface, the concrete classes are pretty much able to return what they want. They don't _have_ to return a string, but in this case the pizza joint is feeling generous.
+This is a contrived, albeit simple, example. The classes do their contractual thing by implementing `Pizza`, and adhere to it by defining a `bake()` function. Peaches and gravy. Even though they define the function required in the interface, the concrete classes are pretty much able to return what they want. They don't _have_ to return a string, but in this case the pizza joint is feeling generous.
 
 Here's what a pizza factory and a pizza place might look like:
 

@@ -22,7 +22,7 @@ Landed in Philly. Longest (perceived) flight of my life.
 
 ![Lehigh][lehighValley]
 
-This is the Lehigh Valley. Its where my friends live. It is home to a sleepy college town with some great architecture. If you've ever watched Madmen, Bethelehem steel is based out of this valley.
+This is the Lehigh Valley. Its where my friends live. It is home to a sleepy college town with some great architecture. If you've ever watched Madmen, Bethlehem steel is based out of this valley.
 
 Speaking of which, I'd recommend hitting up the Steel Stacks; its an old steel mill/foundry, except it has been repurposed as a sort of downtown/event hub.
 
@@ -100,7 +100,7 @@ Afterwards we drove into the Poconos and found a cold and windy lake.
 
 I would later jump into the lake just wearing my skivvies, but that isn't something I'm gonna post here :grin:
 
-I visited the Philidelphia home of Edgar Allen Poe
+I visited the Philadelphia home of Edgar Allen Poe
 
 ![Poe1][poe1]
 ![Poe2][poe2]

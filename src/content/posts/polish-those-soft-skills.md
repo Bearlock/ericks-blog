@@ -71,7 +71,7 @@ At least, not if they don't _also_ turn their teammates into rockstar-unicorns. 
 
 A team of moderately talented software engineers who can pull together and work well as a unit _always, always, always_ beat out a rockstar.
 
-The rockstar is an island unto themselves, but a solid team is a force to be reckoned with. There's support, there's accounting for each other's gaps, there's camraderie, and there's blessed space and capacity inherent to a good team. They will outperform and outpace any single individual, especially in today's multi-cloud, multi-service, multi-discipline world. There's no possible way an individual can be an expert at _everything_, but a group of solid folks are more likely to get close to that ideal.
+The rockstar is an island unto themselves, but a solid team is a force to be reckoned with. There's support, there's accounting for each other's gaps, there's camaraderie, and there's blessed space and capacity inherent to a good team. They will outperform and outpace any single individual, especially in today's multi-cloud, multi-service, multi-discipline world. There's no possible way an individual can be an expert at _everything_, but a group of solid folks are more likely to get close to that ideal.
 
 And being good at "teamworking" isn't exactly onerous. It requires a modicum of empathy and self-reflection. It requires a little bit of ego-suppression and team-building.
 
