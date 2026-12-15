@@ -4,6 +4,7 @@ import preact from "@astrojs/preact";
 import icon from "astro-icon";
 
 import expressiveCode from "astro-expressive-code";
+import { unified } from "@astrojs/markdown-remark";
 import rehypeSlug from 'rehype-slug';
 import rehypeAutolinkHeadings from 'rehype-autolink-headings';
 
@@ -26,20 +27,22 @@ export default defineConfig({
     })
   ],
   markdown: {
-    rehypePlugins: [
-      rehypeSlug,
-      [
-        rehypeAutolinkHeadings,
-        {
-          behavior: "wrap",
-          headerProperties: {
-            className: ["anchor"]
-          },
-          properties: {
-            className: ["anchor-link"]
+    processor: unified({
+      rehypePlugins: [
+        rehypeSlug,
+        [
+          rehypeAutolinkHeadings,
+          {
+            behavior: "wrap",
+            headerProperties: {
+              className: ["anchor"]
+            },
+            properties: {
+              className: ["anchor-link"]
+            }
           }
-        }
+        ]
       ]
-    ]
+    })
   }
 });
