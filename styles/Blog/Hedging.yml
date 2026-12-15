@@ -1,0 +1,15 @@
+extends: existence
+message: "Hedge: '%s' softens your point — consider cutting it."
+level: suggestion
+ignorecase: true
+tokens:
+  - I'm not sure
+  - I guess
+  - I suppose
+  - I dunno
+  - or something
+  - I could be wrong
+  - maybe I'm
+  - it seems like
+  - arguably
+  - perhaps

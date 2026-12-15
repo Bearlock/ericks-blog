@@ -1,0 +1,19 @@
+extends: existence
+message: "Cliché: '%s' — say it in your own words."
+level: suggestion
+ignorecase: true
+tokens:
+  - at the end of the day
+  - think outside the box
+  - low-hanging fruit
+  - move the needle
+  - when all is said and done
+  - needle in a haystack
+  - paradigm shift
+  - best of both worlds
+  - tip of the iceberg
+  - the elephant in the room
+  - back to the drawing board
+  - par for the course
+  - bite the bullet
+  - the bottom line

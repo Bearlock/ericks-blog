@@ -9,6 +9,7 @@
     "check": "astro check",
     "spell": "cspell --no-progress \"src/content/**/*.md\"",
     "preview": "astro preview",
+    "prose": "vale src/content",
     "astro": "astro"
   },
   "devDependencies": {
