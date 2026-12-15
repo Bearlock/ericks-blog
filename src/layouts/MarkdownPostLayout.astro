@@ -12,11 +12,11 @@ const { frontmatter } = Astro.props;
       <p class="description"><em>{frontmatter.description}</em></p>
       {frontmatter.hasOwnProperty('image') ? <img src={frontmatter.image.url} width="300" alt={frontmatter.image.alt} /> : ''}
     </div>
-    <div class="tags">
+    <ul class="tags">
       {frontmatter.tags.map((tag) => (
-      <p><a class="tag" href=`/tags/${tag}`>{tag}</a></p>
+      <li><a class="tag" href={`/tags/${encodeURIComponent(tag)}`}>{tag}</a></li>
       ))}
-    </div>
+    </ul>
   </div>
   <slot />
 </BasePostLayout>

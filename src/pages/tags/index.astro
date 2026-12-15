@@ -7,9 +7,9 @@ const pageTitle = "Tag Index";
 ---
 
 <BaseLayout pageTitle={pageTitle}>
-  <div class="tags">
+  <ul class="tags">
     {tags.map((tag) => (
-      <p><a class="tag" href=`/tags/${tag}`>{tag}</a></p>
+      <li><a class="tag" href={`/tags/${encodeURIComponent(tag)}`}>{tag}</a></li>
     ))}
-  </div>
+  </ul>
 </BaseLayout>

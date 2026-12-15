@@ -8,11 +8,15 @@ interface Props {
 }
 
 const { post } = Astro.props;
+
+const excerpt = createExcerpt(post.body);
+const preview = excerpt.length > 300
+  ? `${excerpt.slice(0, 300).replace(/\s+\S*$/, "")}…`
+  : excerpt;
 ---
 
 <div class="post">
   <Date datetime={post.data.date} />
-  <h3 class="post-title"><a href=`/posts/${post.id}`>{post.data.title}</a></h3>
-  <p>{`${createExcerpt(post.body).substring(0, 300)}...`}</p>
-  <br />
+  <h2 class="post-title"><a href={`/posts/${post.id}`}>{post.data.title}</a></h2>
+  <p>{preview}</p>
 </div>
