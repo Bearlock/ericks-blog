@@ -21,7 +21,7 @@ Right away, the word _delight_ indicates an emotional connection. To me, there h
 
 ## Vue helps a little
 
-Good frontend programming is harder. Not just the design aspect of it, but all of it. Between frameworks, tooling, libraries, browser compatiblity, mobile responsiveness, accessibility, testing, etc. It can get overwhelming. The ("new") hotness in frontend programming is component-based programming. I love the OO principle of `favoring composition over inheritance`, so I drank deep from this kool-aid. We use [Vue][vuejs] where I work, but I would be just as happy using other component-based vehicles ([React][reactjs], [mithril][mithriljs]). There are pros and cons to Vue, but as a framework it enables me to evaluate my design choices. This isn't to say I write good frontend code (I don't), but I'm learning to make good design decisions and considerations. Effective tools are those that make doing the right thing, the easy thing. 
+Good frontend programming is harder. Not just the design aspect of it, but all of it. Between frameworks, tooling, libraries, browser compatibility, mobile responsiveness, accessibility, testing, etc. It can get overwhelming. The ("new") hotness in frontend programming is component-based programming. I love the OO principle of `favoring composition over inheritance`, so I drank deep from this kool-aid. We use [Vue][vuejs] where I work, but I would be just as happy using other component-based vehicles ([React][reactjs], [mithril][mithriljs]). There are pros and cons to Vue, but as a framework it enables me to evaluate my design choices. This isn't to say I write good frontend code (I don't), but I'm learning to make good design decisions and considerations. Effective tools are those that make doing the right thing, the easy thing. 
 
 ## Jest helps some too
 
@@ -33,7 +33,7 @@ My favorite thing about Jest is how out-of-the-box everything is. I'm used to a 
 - Mocha as my test runner
 - Chai for BDD assertions
 - Sinon for mocking
-- SinonChai for some syntatic sugar
+- SinonChai for some syntactic sugar
 - Proxyquire for injecting my own mocked dependencies
 - Nyc for test coverage/reporting
 - Probably some other stuff I'm forgetting

@@ -64,7 +64,7 @@ Always sanitize your inputs.
 
 Courtesy of XKCD
 
-### Patterns and Principles of Sofware Design
+### Patterns and Principles of Software Design
 
 Again with the mouthful. Besides the long and syllable-full name, this class has been catching my interest. For the past two weeks we haven't done anything technology, math, or computer-science related; its all been focused on what patterns are and how they are applied in various facets of the physical world. Examples we went over primarily had to do with architecture and how patterns in architecture can be applied to improve human spaces and quality of life. A book referenced many times in this course thus far is [A Pattern Language][apattlang] by Christopher Alexander.
 

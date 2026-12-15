@@ -131,7 +131,7 @@ if (expansionCookie == "false"){
 }
 ```
 
-It feels... a little hacked together or incomplete; maybe unnecessary? If you don't know, Javascript has two main comparison operators `==` and `===`. `===` is a stricter comparison operator and usually the one recommended. `==` can do weird things if you're not expecting it or used to it, namely, coverting the operands on either sides to the same type. This is why `1 == "1"` returns true (type coversion) but `1 === "1"` returns false (strict comparison). 
+It feels... a little hacked together or incomplete; maybe unnecessary? If you don't know, Javascript has two main comparison operators `==` and `===`. `===` is a stricter comparison operator and usually the one recommended. `==` can do weird things if you're not expecting it or used to it, namely, converting the operands on either sides to the same type. This is why `1 == "1"` returns true (type conversion) but `1 === "1"` returns false (strict comparison). 
 
 ### How I want to change these things
 
@@ -173,7 +173,7 @@ document.cookie = `collapsibleId${id}=${id};`;
 
 This change is a little more compact, but still a little rough to read in my opinion; probably because of the sequential semi-colons at the end. 
 
-Lastly, I decided to break this out into its own function. The code above is merely doing that coversion, assigning it to a variable, and using that variable somewhere else. A function can encapsulate that behavior and just return the right boolean value. 
+Lastly, I decided to break this out into its own function. The code above is merely doing that conversion, assigning it to a variable, and using that variable somewhere else. A function can encapsulate that behavior and just return the right boolean value. 
 
 We go from this:
 

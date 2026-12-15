@@ -8,11 +8,11 @@ tags: ["no code", "meta"]
 
 ## I don't usually do this
 
-Pubicly self-reflect that is.
+Publicly self-reflect that is.
 
 I usually write about tech stuff and programming. It's what I do; it's easy enough to pump out, and it's compact and digestible on the web. It looks good on a resume and it makes _me_ look like a pseudo-intellectual. Writing about programming doesn't require poetry or prose. It can be about as engaging as a math textbook. And while I'm sure I have dear family and friends that read this, I can confidently say that they aren't reading anything on this site expecting to get any sort of emotional sustenance, visceral reaction, or a challenge to their beliefs.
 
-In other words — my writing on here is pretty sterile. Maybe embarassingly so.
+In other words — my writing on here is pretty sterile. Maybe embarrassingly so.
 
 You can't hurt anyone by writing about how to implement something in code — but that also means you can't connect to someone on a basic human level.
 
@@ -34,7 +34,7 @@ Maybe it's the subject matter, or maybe it's me.
 
 ## Meta-gazing
 
-Writing doesn't come to me easily even though I like to pretend it does; or rather, putting words on paper comes easily but I'm not so sure substance does. Maybe that's a bit of imposter syndrome creeping in and casting a looming shadow over anything and everything that I do. I've come to terms with it. Mostly. Like Rebecca, I have both pride and duty in my work and in my writing. I'm capable, I usually know what I'm talking about, and I can pick stuff up given time. Some people have told me that they like my writing and that feels gratifying. People stroking your ego always feels gratifying, expecially when they're complimenting you on something you like to do, and I honestly like writing. I like putting my thoughts and ideas to paper, regardless of how superficial they are. But there is also that niggling feeling in the back of my head that what I'm writing isn't doing anything. I worry _a little bit_ that I'm not impacting my community/peers/world at large, but beyond that, I worry that my writing isn't impacting _me_, sort of on a personal growth or introspective level.
+Writing doesn't come to me easily even though I like to pretend it does; or rather, putting words on paper comes easily but I'm not so sure substance does. Maybe that's a bit of imposter syndrome creeping in and casting a looming shadow over anything and everything that I do. I've come to terms with it. Mostly. Like Rebecca, I have both pride and duty in my work and in my writing. I'm capable, I usually know what I'm talking about, and I can pick stuff up given time. Some people have told me that they like my writing and that feels gratifying. People stroking your ego always feels gratifying, especially when they're complimenting you on something you like to do, and I honestly like writing. I like putting my thoughts and ideas to paper, regardless of how superficial they are. But there is also that niggling feeling in the back of my head that what I'm writing isn't doing anything. I worry _a little bit_ that I'm not impacting my community/peers/world at large, but beyond that, I worry that my writing isn't impacting _me_, sort of on a personal growth or introspective level.
 
 I like what I'm doing, but am I just navel-gazing?  
 Ruminating on navel-gazing **definitely** feels like navel-gazing.

@@ -1,9 +1,9 @@
 ---
 title: "Messing with Lakka and a Chromebox"
-description: Using an Asus Chrombox to create an emulation station with Lakka Linux
+description: Using an Asus Chromebox to create an emulation station with Lakka Linux
 date: 2016-02-22
 draft: false
-tags: ["code", "linux", "rasbperry pi"]
+tags: ["code", "linux", "raspberry pi"]
 ---
 
 ## What to do
@@ -34,7 +34,7 @@ All of this of course, lead to the logical conclusion that the current best use 
 
 1. Works with most USB enabled controllers; I happen to have a nifty afterglow controller for the Xbox One that I wanna use.
 2. Stupid easy setup. I've read the horror stories about setting up RetroPi; I don't wanna deal with that.
-3. With 4 gigs of RAM, it should be able to play most pre-millenium games with ease. No lag, no loss of fidelity. ([specs][chromespecs] in case anyone wants to see 'em)
+3. With 4 gigs of RAM, it should be able to play most pre-millennium games with ease. No lag, no loss of fidelity. ([specs][chromespecs] in case anyone wants to see 'em)
 
 With that being said, I decided to try out [Lakka][lakkaos].
 

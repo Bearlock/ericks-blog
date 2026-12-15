@@ -16,9 +16,9 @@ It's harder to make that repeatable and idempotent on every developer's machine 
 
 For most shops, onboarding/setup of a project is a hodge-podge of tribal knowledge, scripts, spit, and luck. Some places are able to inject a little more rigor into their process and adopt tools like [`make`][make], or lean into baking scripts into their `package.json` (or whatever their stack's equivalent is).
 
-And to be honest, it's a good move. `make` is ubiquituous — you can find it on almost any machine or OS, the syntax is straightforward enough, and it starts to give the setup of a project some semblance of structure.
+And to be honest, it's a good move. `make` is ubiquitous — you can find it on almost any machine or OS, the syntax is straightforward enough, and it starts to give the setup of a project some semblance of structure.
 
-The problem with this more rigourous process is that composition or orchestration of various elements is unwieldy. Often, getting a project ready for development involves jitterbugging through a series of complex steps, chaining together actions, installing dependencies, handling known failure modes, and ensuring everything works as expected.
+The problem with this more rigorous process is that composition or orchestration of various elements is unwieldy. Often, getting a project ready for development involves jitterbugging through a series of complex steps, chaining together actions, installing dependencies, handling known failure modes, and ensuring everything works as expected.
 
 ![Pepe Silvia][pepesilvia] *It can leave you a little... flustered*
 

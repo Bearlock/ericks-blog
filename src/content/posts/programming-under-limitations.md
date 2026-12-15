@@ -16,7 +16,7 @@ Again, solutions that involve throwing yourself at a concrete wall aren't soluti
 
 ## Squats and Oats
 
-A good analog is weight-lifting. Safe weight-lifting involves a dose of introspection and being honest with personal limits. A proper lift needs both good form and enough weight to challenge muscles. There's a natural opposing dichotomy in this dynamic. Pushing boundaries enough to become strong without injury is key. The same is true in software development. There will almost always be a limiting factor. Learning how to surpass these limits induces growth in both creativy and problem solving. 
+A good analog is weight-lifting. Safe weight-lifting involves a dose of introspection and being honest with personal limits. A proper lift needs both good form and enough weight to challenge muscles. There's a natural opposing dichotomy in this dynamic. Pushing boundaries enough to become strong without injury is key. The same is true in software development. There will almost always be a limiting factor. Learning how to surpass these limits induces growth in both creativity and problem solving. 
 
 And like weight-lifting, the individual needs consideration. This isn't to say that everyone can lift as much as [Hafþór Júlíus Björnsson][bjornsson]. I mean, look at that guy. 
 
@@ -36,7 +36,7 @@ Iwata also helped with the development of Pokemon Gold/Silver. Again, the projec
 
 ## Call me Candide
 
-This is probably an overly naive and overly optimistic take. The persistant myth of man overcoming adversity is one I subscribe to; it's probably what makes me (and humanity) so stubborn. And I've seen this myth be dogmatically applied to the detriment of others. 
+This is probably an overly naive and overly optimistic take. The persistent myth of man overcoming adversity is one I subscribe to; it's probably what makes me (and humanity) so stubborn. And I've seen this myth be dogmatically applied to the detriment of others. 
 
 To paraphrase Kenny Rogers, sometimes you gotta know when to hold 'em, sometimes you gotta know when to fold 'em. Giving something 100% effort and surpassing an obstacle is admirable and gives a pretty good high. But flirting with burn out, soul-sucking "crunch" times, and feeding people through the meat-grinder is bound to ruin the software development industry (just look at the [current state][telltale] of [game development][rockstar]).
 

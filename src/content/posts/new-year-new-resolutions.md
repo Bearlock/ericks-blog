@@ -79,7 +79,7 @@ Sadly this is another thing I'm bad at. For this website I'm thinking about back
 
 Luckily I feel that school will help me meet this resolution as well. I'm taking a class on software design patterns and principles along with a database theory course. I will also be doing some self-study on my own on functional programming (maybe).
 
-## 10. Engage the Arts and Humanites
+## 10. Engage the Arts and Humanities
 
 I don't have a single artistic bone in my body. Last year I don't think I did anything remotely artistic or related to the humanities.
 

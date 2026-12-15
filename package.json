@@ -7,8 +7,12 @@
     "start": "astro dev",
     "build": "astro build",
     "check": "astro check",
+    "spell": "cspell --no-progress \"src/content/**/*.md\"",
     "preview": "astro preview",
     "astro": "astro"
+  },
+  "devDependencies": {
+    "cspell": "^10.7.0"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
