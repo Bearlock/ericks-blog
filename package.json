@@ -8,6 +8,7 @@
     "build": "astro build",
     "check": "astro check",
     "preview": "astro preview",
+    "prose": "vale src/content",
     "astro": "astro"
   },
   "dependencies": {
