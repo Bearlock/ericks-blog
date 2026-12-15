@@ -12,7 +12,7 @@ const { post } = Astro.props;
 
 <div class="post">
   <Date datetime={post.data.date} />
-  <h3 class="post-title"><a href=`/posts/${post.slug}`>{post.data.title}</a></h3>
+  <h3 class="post-title"><a href=`/posts/${post.id}`>{post.data.title}</a></h3>
   <p>{`${createExcerpt(post.body).substring(0, 300)}...`}</p>
   <br />
 </div>
