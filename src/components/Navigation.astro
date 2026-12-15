@@ -1,13 +1,20 @@
 ---
 import { Icon } from 'astro-icon/components';
 import Hamburger from "./Hamburger.astro";
+import ThemeIcon from "./ThemeIcon.astro";
+
+const path = Astro.url.pathname;
+const isActive = (href) => path === href || (href !== "/" && path.startsWith(href));
 ---
 <div class="navi">
   <a class="brand" href="/">Robots Have Feelings</a>
-  <Hamburger />
+  <div class="nav-actions">
+    <ThemeIcon />
+    <Hamburger />
+  </div>
   <ul class="nav-links" id="nav-links">
-    <li><a href="/about/">About</a></li>
-    <li><a href="/tags/">Tags</a></li>
+    <li><a href="/about/" aria-current={isActive("/about/") ? "page" : undefined}>About</a></li>
+    <li><a href="/tags/" aria-current={isActive("/tags/") ? "page" : undefined}>Tags</a></li>
     <li><a href="https://github.com/bearlock" aria-label="GitHub"><Icon name="mdi:github" aria-hidden="true" /></a></li>
     <li><a href="https://linkedin.com/in/bearlock" aria-label="LinkedIn"><Icon name="mdi:linkedin" aria-hidden="true" /></a></li>
     <li><a href="/rss.xml" aria-label="RSS feed"><Icon name="mdi:rss" aria-hidden="true" /></a></li>

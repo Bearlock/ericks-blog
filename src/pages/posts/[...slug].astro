@@ -3,15 +3,28 @@ import { getCollection, render } from 'astro:content';
 import MarkdownPostLayout from '../../layouts/MarkdownPostLayout.astro';
 
 export async function getStaticPaths() {
-  const blogEntries = await getCollection('posts');
-  return blogEntries.map(entry => ({
-    params: { slug: entry.id }, props: { entry },
+  const posts = (await getCollection('posts'))
+    .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+  return posts.map((entry, i) => ({
+    params: { slug: entry.id },
+    props: {
+      entry,
+      older: posts[i + 1] ?? null,
+      newer: posts[i - 1] ?? null,
+    },
   }));
 }
 
-const { entry } = Astro.props;
-const { Content } = await render(entry);
+const { entry, older, newer } = Astro.props;
+const { Content, headings } = await render(entry);
 ---
-<MarkdownPostLayout frontmatter={entry.data}>
+<MarkdownPostLayout
+  frontmatter={entry.data}
+  headings={headings}
+  body={entry.body}
+  older={older}
+  newer={newer}
+>
   <Content />
 </MarkdownPostLayout>

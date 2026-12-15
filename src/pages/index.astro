@@ -1,28 +1,18 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import Blogpost from "../components/Blogpost.astro";
+import PostList from "../components/PostList.astro";
 
-const allPosts = await getCollection("posts", ({ data }) => {
-  return data.draft !== true;
-});
-
-allPosts.sort((a, b) => {
-  if (a.data.date < b.data.date) {
-    return 1;
-  }
-
-  if (a.data.date > b.data.date) {
-    return -1;
-  }
-
-  return 0;
-});
+const allPosts = (await getCollection("posts", ({ data }) => data.draft !== true))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
 const pageTitle = "Posts";
 ---
 
 <BaseLayout pageTitle={pageTitle}>
-  {allPosts.map((post) => <Blogpost post={post} />)}
+  <p class="intro">
+    Thoughts on software, and the occasional detour into everything else.
+    I'm bad at updating this, but I drop the odd nugget of wisdom into the void.
+  </p>
+  <PostList posts={allPosts} />
 </BaseLayout>
-

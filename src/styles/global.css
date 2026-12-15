@@ -168,12 +168,12 @@ header { margin-bottom: 1rem; }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
   gap: 0.75rem;
   margin-top: 0.5rem;
 }
 
 .brand {
+  margin-right: auto;        /* pushes nav links / actions to the right */
   font-weight: 700;
   font-size: var(--size-h2);
   line-height: 1.1;
@@ -181,6 +181,12 @@ header { margin-bottom: 1rem; }
 }
 .brand:visited { color: var(--brand); }
 .brand:hover { color: var(--link-hover); text-decoration: none; }
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
 
 .nav-links {
   display: none;            /* collapsed on mobile until toggled */
@@ -203,6 +209,11 @@ header { margin-bottom: 1rem; }
 }
 .nav-links a:visited { color: var(--brand); }
 .nav-links a:hover { color: var(--link-hover); text-decoration: none; }
+.nav-links a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
 .nav-links svg { width: 1.2em; height: 1.2em; }
 
 .hamburger {
@@ -231,23 +242,89 @@ header { margin-bottom: 1rem; }
     align-items: center;
     width: auto;
     gap: 1.25rem;
+    order: 1;
   }
   .nav-links a { padding: 0; font-size: var(--size-h3); }
+  .nav-actions { order: 2; }
 }
 
-/* ---------- Posts ---------- */
+/* ---------- Home / post list ---------- */
 
-.post { margin-bottom: 2.5rem; }
-.post-date {
-  margin: 0 0 0.25rem;
+.intro {
+  margin: 0.5rem 0 2rem;
+  color: var(--muted);
+}
+
+.year-group { margin-bottom: 2.5rem; }
+.year {
+  margin: 0 0 1rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: var(--size-h3);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.post-list { margin: 0; padding: 0; list-style: none; }
+.post-row { margin-bottom: 1.75rem; }
+
+.post-title { margin: 0 0 0.15rem; }         /* size comes from the h1/h2/h3 tag */
+.post-title a { color: var(--link); }
+
+.post-meta {
+  margin: 0 0 0.35rem;
   font-size: var(--text-sm);
   color: var(--muted);
 }
-.post-title { margin: 0 0 0.5rem; }         /* size comes from the h1/h2 tag */
-.post-title a { color: var(--link); }
+.post-desc { margin: 0; }
 
-.preamble { margin: 1.5rem 0 2rem; }
-.preamble .description { margin: 0.25rem 0 1rem; color: var(--muted); }
+/* ---------- Single post ---------- */
+
+.preamble { margin: 1rem 0 2rem; }
+.preamble .description {
+  margin: 0.25rem 0 1rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.toc {
+  margin: 0 0 2.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--panel);
+}
+.toc-title {
+  margin: 0 0 0.5rem;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.toc ul { margin: 0; padding: 0; list-style: none; }
+.toc li { font-size: var(--text-sm); line-height: 1.6; }
+.toc li a { font-size: var(--text-sm); }
+.toc-depth-3 { padding-left: 1rem; }
+
+.post-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+.post-nav-item { flex: 1 1 40%; min-width: 12rem; }
+.post-nav-newer { text-align: right; }
+.post-nav-label {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+.post-nav-title { font-weight: 600; }
+.post-nav-all { align-self: center; font-weight: 700; white-space: nowrap; }
 
 /* ---------- Tags ---------- */
 
@@ -283,6 +360,21 @@ footer { margin-top: 3rem; text-align: center; }
 }
 .footy:visited { color: var(--brand); }
 .footy:hover { color: var(--link-hover); text-decoration: none; }
+
+.footer-meta {
+  margin: 0.5rem 0 0;
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+/* ---------- Tag cloud (tag index) ---------- */
+
+.tag-cloud { align-items: baseline; }
+.tag-count { font-size: 0.8em; font-weight: 400; opacity: 0.7; }
+.tier-1 { font-size: var(--text-sm); }
+.tier-2 { font-size: var(--text-base); }
+.tier-3 { font-size: var(--size-h4); }
+.tier-4 { font-size: var(--size-h3); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
