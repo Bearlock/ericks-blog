@@ -1,14 +1,16 @@
 ---
 import { Icon } from 'astro-icon/components';
+import Hamburger from "./Hamburger.astro";
 ---
 <div class="navi">
-  <h2 class="heado"><a class="heady" href="/">Robots Have Feelings</a></h2>
-  <div class="nav-links">
-    <a href="/about/">About</a>
-    <a href="/tags/">Tags</a>
-    <a href="https://github.com/bearlock"><Icon name="mdi:github" /></a>
-    <a href="https://linkedin.com/in/bearlock"><Icon name="mdi:linkedin" /></a>
-    <a href="/rss.xml"><Icon name="mdi:rss" /></a>
-  </div>
+  <a class="brand" href="/">Robots Have Feelings</a>
+  <Hamburger />
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/about/">About</a></li>
+    <li><a href="/tags/">Tags</a></li>
+    <li><a href="https://github.com/bearlock" aria-label="GitHub"><Icon name="mdi:github" aria-hidden="true" /></a></li>
+    <li><a href="https://linkedin.com/in/bearlock" aria-label="LinkedIn"><Icon name="mdi:linkedin" aria-hidden="true" /></a></li>
+    <li><a href="/rss.xml" aria-label="RSS feed"><Icon name="mdi:rss" aria-hidden="true" /></a></li>
+  </ul>
 </div>
 <hr />
