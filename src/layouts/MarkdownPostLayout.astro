@@ -1,22 +1,63 @@
 ---
 import BasePostLayout from "./BasePostLayout.astro";
 import Date from "../components/Date.astro";
+import { readingTime } from "../utils/reading-time.js";
 
-const { frontmatter } = Astro.props;
+const { frontmatter, headings = [], body, older, newer } = Astro.props;
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
 ---
 <BasePostLayout pageTitle={frontmatter.title}>
-  <div class="preamble">
-    <div>
-      <Date datetime={frontmatter.date} />
+  <article>
+    <div class="preamble">
       <h1 class="post-title">{frontmatter.title}</h1>
-      <p class="description"><em>{frontmatter.description}</em></p>
-      {frontmatter.hasOwnProperty('image') ? <img src={frontmatter.image.url} width="300" alt={frontmatter.image.alt} /> : ''}
+      <p class="post-meta">
+        <Date datetime={frontmatter.date} />
+        {body && <><span aria-hidden="true"> · </span>{readingTime(body)} min read</>}
+      </p>
+      {frontmatter.description && <p class="description">{frontmatter.description}</p>}
+      {frontmatter.image && (
+        <img src={frontmatter.image.url} width="600" alt={frontmatter.image.alt} />
+      )}
+      <ul class="tags">
+        {frontmatter.tags.map((tag) => (
+          <li><a class="tag" href={`/tags/${encodeURIComponent(tag)}`}>{tag}</a></li>
+        ))}
+      </ul>
     </div>
-    <ul class="tags">
-      {frontmatter.tags.map((tag) => (
-      <li><a class="tag" href={`/tags/${encodeURIComponent(tag)}`}>{tag}</a></li>
-      ))}
-    </ul>
-  </div>
-  <slot />
+
+    {toc.length >= 3 && (
+      <nav class="toc" aria-label="Table of contents">
+        <p class="toc-title">Contents</p>
+        <ul>
+          {toc.map((h) => (
+            <li class={`toc-depth-${h.depth}`}><a href={`#${h.slug}`}>{h.text}</a></li>
+          ))}
+        </ul>
+      </nav>
+    )}
+
+    <div class="post-body">
+      <slot />
+    </div>
+  </article>
+
+  <nav class="post-nav" aria-label="More posts">
+    <div class="post-nav-item post-nav-older">
+      {older && (
+        <a href={`/posts/${older.id}`}>
+          <span class="post-nav-label">← Older</span>
+          <span class="post-nav-title">{older.data.title}</span>
+        </a>
+      )}
+    </div>
+    <a class="post-nav-all" href="/">All posts</a>
+    <div class="post-nav-item post-nav-newer">
+      {newer && (
+        <a href={`/posts/${newer.id}`}>
+          <span class="post-nav-label">Newer →</span>
+          <span class="post-nav-title">{newer.data.title}</span>
+        </a>
+      )}
+    </div>
+  </nav>
 </BasePostLayout>

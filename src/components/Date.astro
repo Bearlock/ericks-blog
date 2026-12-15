@@ -1,12 +1,12 @@
 ---
-const { datetime } = Astro.props
-const dateOptions = {
-  year: "numeric",
-  month: "long",
-  day: "numeric"
-};
+const { datetime, format = "long" } = Astro.props;
 
-const niceDate = datetime.toLocaleDateString("en-US", dateOptions);
+const options = format === "short"
+  ? { month: "short", day: "numeric" }
+  : { year: "numeric", month: "long", day: "numeric" };
+
+const niceDate = datetime.toLocaleDateString("en-US", options);
+const iso = datetime.toISOString().slice(0, 10);
 ---
 
-<p class="post-date"><em>{niceDate}</em></p>
+<time datetime={iso}>{niceDate}</time>

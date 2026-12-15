@@ -168,12 +168,12 @@ header { margin-bottom: 1rem; }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
   gap: 0.75rem;
   margin-top: 0.5rem;
 }
 
 .brand {
+  margin-right: auto;        /* pushes nav links / actions to the right */
   font-weight: 700;
   font-size: var(--size-h2);
   line-height: 1.1;
@@ -182,28 +182,46 @@ header { margin-bottom: 1rem; }
 .brand:visited { color: var(--brand); }
 .brand:hover { color: var(--link-hover); text-decoration: none; }
 
-.nav-links {
+/* The menu: text links (About/Tags) over a row of icon actions
+   (social + theme toggle). Collapsed on mobile, inline on desktop. */
+.nav-menu {
   display: none;            /* collapsed on mobile until toggled */
-  width: 100%;              /* when shown, wraps to its own row */
+  width: 100%;              /* when shown, drops to its own row */
   flex-direction: column;
-  gap: 0.25rem;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+.nav-menu.expanded { display: flex; }
+
+.nav-primary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
   margin: 0;
   padding: 0;
   list-style: none;
-  font-weight: 700;
 }
-.nav-links.expanded { display: flex; }
-
-.nav-links a {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.5rem 0;
+.nav-primary a {
+  font-weight: 700;
   font-size: var(--size-h4);
   color: var(--brand);
 }
-.nav-links a:visited { color: var(--brand); }
-.nav-links a:hover { color: var(--link-hover); text-decoration: none; }
-.nav-links svg { width: 1.2em; height: 1.2em; }
+.nav-primary a:visited { color: var(--brand); }
+.nav-primary a:hover { color: var(--link-hover); text-decoration: none; }
+.nav-primary a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+.nav-utility {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+.nav-utility a { display: inline-flex; color: var(--brand); }
+.nav-utility a:hover { color: var(--link-hover); }
+.nav-utility svg { width: 1.5rem; height: 1.5rem; }
 
 .hamburger {
   display: inline-flex;
@@ -225,29 +243,137 @@ header { margin-bottom: 1rem; }
 
 @media (min-width: 685px) {
   .hamburger { display: none; }
-  .nav-links {
+  .nav-menu {
     display: flex;
     flex-direction: row;
     align-items: center;
     width: auto;
+    gap: 1.5rem;
+    margin-top: 0;
+  }
+  .nav-primary {
+    flex-direction: row;
+    align-items: center;
     gap: 1.25rem;
   }
-  .nav-links a { padding: 0; font-size: var(--size-h3); }
+  .nav-primary a { font-size: var(--size-h3); }
 }
 
-/* ---------- Posts ---------- */
+/* ---------- Home / post list ---------- */
 
-.post { margin-bottom: 2.5rem; }
-.post-date {
-  margin: 0 0 0.25rem;
+.intro {
+  max-width: 34rem;
+  margin: 0.5rem 0 2.5rem;
+  font-size: 1.15rem;
+}
+
+.year-group { margin-bottom: 2rem; }
+.year {
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: var(--size-h4);
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.post-list { margin: 0; padding: 0; list-style: none; }
+
+/* Each post is a date rail + its title/description/tags. */
+.post-row {
+  display: grid;
+  gap: 0.2rem;
+  margin-bottom: 1.25rem;
+}
+
+.post-rail {
+  font-size: var(--text-sm);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.post-rt::before { content: " · "; }
+
+.post-main { min-width: 0; }
+.post-title { margin: 0; line-height: 1.25; }  /* size comes from the h1/h2/h3 tag */
+.post-title a { color: var(--link); }
+.post-desc { margin: 0.1rem 0 0; }
+.post-tags {
+  margin: 0.15rem 0 0;
   font-size: var(--text-sm);
   color: var(--muted);
 }
-.post-title { margin: 0 0 0.5rem; }         /* size comes from the h1/h2 tag */
-.post-title a { color: var(--link); }
 
-.preamble { margin: 1.5rem 0 2rem; }
-.preamble .description { margin: 0.25rem 0 1rem; color: var(--muted); }
+/* The single-post meta line (date · reading time) */
+.post-meta {
+  margin: 0 0 0.35rem;
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+@media (min-width: 640px) {
+  .post-row {
+    grid-template-columns: 6rem 1fr;
+    column-gap: 1.75rem;
+    align-items: baseline;
+  }
+  .post-rail {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    gap: 0.1rem;
+  }
+  .post-rt::before { content: none; }
+}
+
+/* ---------- Single post ---------- */
+
+.preamble { margin: 1rem 0 2rem; }
+.preamble .description {
+  margin: 0.25rem 0 1rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.toc {
+  margin: 0 0 2.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--panel);
+}
+.toc-title {
+  margin: 0 0 0.5rem;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.toc ul { margin: 0; padding: 0; list-style: none; }
+.toc li { font-size: var(--text-sm); line-height: 1.6; }
+.toc li a { font-size: var(--text-sm); }
+.toc-depth-3 { padding-left: 1rem; }
+
+.post-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+.post-nav-item { flex: 1 1 40%; min-width: 12rem; }
+.post-nav-newer { text-align: right; }
+.post-nav-label {
+  display: block;
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+.post-nav-title { font-weight: 600; }
+.post-nav-all { align-self: center; font-weight: 700; white-space: nowrap; }
 
 /* ---------- Tags ---------- */
 
@@ -283,6 +409,21 @@ footer { margin-top: 3rem; text-align: center; }
 }
 .footy:visited { color: var(--brand); }
 .footy:hover { color: var(--link-hover); text-decoration: none; }
+
+.footer-meta {
+  margin: 0.5rem 0 0;
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+/* ---------- Tag cloud (tag index) ---------- */
+
+.tag-cloud { align-items: baseline; }
+.tag-count { font-size: 0.8em; font-weight: 400; opacity: 0.7; }
+.tier-1 { font-size: var(--text-sm); }
+.tier-2 { font-size: var(--text-base); }
+.tier-3 { font-size: var(--size-h4); }
+.tier-4 { font-size: var(--size-h3); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

@@ -3,7 +3,7 @@ title: "Messing with Lakka and a Chromebox"
 description: Using an Asus Chrombox to create an emulation station with Lakka Linux
 date: 2016-02-22
 draft: false
-tags: ["code", "linux", "rasbperry pi"]
+tags: ["code", "linux", "raspberry pi"]
 ---
 
 ## What to do

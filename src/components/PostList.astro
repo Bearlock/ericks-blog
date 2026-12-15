@@ -1,0 +1,38 @@
+---
+import Date from "./Date.astro";
+import { readingTime } from "../utils/reading-time.js";
+
+// `posts` is expected to be pre-sorted newest-first.
+const { posts } = Astro.props;
+
+const byYear = new Map();
+for (const post of posts) {
+  const year = post.data.date.getFullYear();
+  if (!byYear.has(year)) byYear.set(year, []);
+  byYear.get(year).push(post);
+}
+const years = [...byYear.keys()].sort((a, b) => b - a);
+---
+
+{years.map((year) => (
+  <section class="year-group">
+    <h2 class="year">{year}</h2>
+    <ul class="post-list">
+      {byYear.get(year).map((post) => (
+        <li class="post-row">
+          <div class="post-rail">
+            <Date datetime={post.data.date} format="short" />
+            <span class="post-rt">{readingTime(post.body)} min</span>
+          </div>
+          <div class="post-main">
+            <h3 class="post-title"><a href={`/posts/${post.id}`}>{post.data.title}</a></h3>
+            {post.data.description && <p class="post-desc">{post.data.description}</p>}
+            {post.data.tags?.length > 0 && (
+              <p class="post-tags">{post.data.tags.join(" · ")}</p>
+            )}
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+))}
